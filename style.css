@@ -1,0 +1,71 @@
+/* General body styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #83a4d4, #b6fbff);
+  color: #333;
+}
+
+/* Navigation bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  color: white;
+  padding: 15px 30px;
+}
+nav h1 { margin: 0; font-size: 24px; }
+nav ul { list-style: none; display: flex; gap: 20px; margin: 0; }
+nav ul li a { color: white; text-decoration: none; font-weight: 500; }
+
+/* Playground section */
+.playground { text-align: center; margin: 20px auto; }
+.editors { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+textarea {
+  width: 300px;
+  height: 200px;
+  padding: 10px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+.buttons { margin: 15px 0; }
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background-color: #2980b9; }
+
+/* Output iframe */
+iframe {
+  width: 90%;
+  height: 300px;
+  border: 2px solid #2c3e50;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+/* Snippets list */
+#snippetList {
+  width: 90%;
+  margin: 20px auto;
+  text-align: left;
+}
+#snippetList h3 { margin-bottom: 10px; }
+#snippetList pre {
+  background: #f0f0f0;
+  padding: 10px;
+  border-radius: 5px;
+  overflow-x: auto;
+  margin-bottom: 10px;
+}
